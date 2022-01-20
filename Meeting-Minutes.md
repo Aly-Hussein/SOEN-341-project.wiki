@@ -14,6 +14,7 @@ Welcome to the SOEN-341-project wiki!
 * Division of team in half: Frontend team and backend team. Roles assigned on Discord
 * Created a GitHub repo and invited all team members to it
 * Jonathan adds discussed items to the READ ME file
+* Meeting ended at 4:53
 
 
 Repo section of Sprint #1 to be continued
