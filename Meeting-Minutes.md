@@ -1,8 +1,8 @@
 Welcome to the SOEN-341-project wiki!
 
-## Meeting #1: Thursday, January 20, 2022, at 3:00 pm:
+## Sprint 1
+### Meeting #1: Thursday, January 20, 2022, at 3:00 pm:
 
-### SPRINT 1
 * Introduction and meeting the team 
 * The team talked briefly about the languages they know 
 * Creating roles for each member based on their experience
