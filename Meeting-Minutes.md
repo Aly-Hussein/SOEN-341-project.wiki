@@ -16,8 +16,8 @@ Welcome to the SOEN-341-project wiki!
 * Jonathan adds discussed items to the READ ME file
 * Meeting ended at 4:53
 
-
-Repo section of Sprint #1 to be continued
+**Action Items:**
+* Repo section of Sprint #1 to be completed
 
 
 ***
