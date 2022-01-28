@@ -16,8 +16,11 @@ Welcome to the SOEN-341-project wiki!
 * Jonathan adds discussed items to the READ ME file
 * Meeting ended at 4:53
 
-**Action Items:**
-* Repo section of Sprint #1 to be completed
+### Meeting #2: Thursday, January 27, 2022, at 3:00 pm:
+* Added 3 core User stories with tasks
+* made sure all the team members have the right framework installed and ready to run
+* Meeting ended at 4:53
+
 
 
 ***
