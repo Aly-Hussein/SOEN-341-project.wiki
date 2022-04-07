@@ -24,3 +24,43 @@ Welcome to the SOEN-341-project wiki!
 
 
 ***
+## Sprint 2
+### Meeting #3: February 16, 2022, at 3:00 pm:
+
+* NEW CODEBASE/PROJECT WAS DONE
+* Micheal did vendor on this new project (One feature done)
+* Explaining how the project works
+* Explaining how to connect different pcs to the SQL database
+* Got the code base working on different pcs 
+* Agreed to replace current .NET CORE project with .NET project
+* Basic outline for what we have to do in the future
+* Setup future meeting schedule
+* Decided who is going to demo the code during the TA session (Micheal)
+* Setup a roadmap for future code writing and sprint 3
+
+## Sprint 3
+
+### Meeting #4: February 18, 2022, at 3:00 pm:
+
+* Setting more meetings on a regular basis
+* Assign Jonathan and Brayden and Aly to work on logins and account registration
+* Assign Yves to work on categories 
+* Assign Zach and Michael on adding to cart feature
+
+### Meeting #5: February 25, 2022, at 3:00 pm:
+
+* Made sure everyone is aware of what they are doing on the project
+* Organizing a meeting with people from each feature
+* Organizing the discord to make sure we know who works where
+* Zach has an extra pc to host SQL if needed
+
+## Sprint 4
+
+### Meeting #6: March 18, 2022, at 3:00 pm:
+
+* Aly, Micheal, Brayden, Jonathan were present 
+* Talked about preparation for the demo
+* Micheal showed the working features and the current bugs on this code
+* Talked about how to put testing into future code
+* Almost all features are up
+
